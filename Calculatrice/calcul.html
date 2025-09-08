@@ -1,0 +1,52 @@
+<!DOCTYPE html,css,js>
+	<html>
+		<head>
+			<meta charset="utf-8"/>
+			<title>calculatrice</title>
+			<script type="text/javascript" src="calcul.js"></script>
+			<link rel="stylesheet" href="style.css" />
+		</head>
+		<body>
+			<div class="bg"> </div> 
+			<div class="main"> 
+				<form name="form">
+					<input class="textview" name="textview">
+				</form>
+				<table>
+					<tr>
+						<td><input id="intC" class="button" type="button" value="C" onclick="clean()" ></td>
+						<td><input id="intD" class="button" type="button" value="<" onclick="supp()"></td>
+						<td><input id="intM" class="button" type="button" value="/" onclick="insertion('/')" ></td>
+						<td><input id="intM" class="button" type="button" value="x" onclick="insertion('*')"></td>
+					</tr>
+					<tr>
+						<td><input id="int" class="button" type="button" value="7" onclick="insertion(7)" ></td>
+						<td><input id="int" class="button" type="button" value="8" onclick="insertion(8)" ></td>
+						<td><input id="int" class="button" type="button" value="9" onclick="insertion(9)" ></td>
+						<td><input id="intM" class="button" type="button" value="+" onclick="insertion('+')" ></td>
+					</tr>
+					<tr>
+						<td><input id="int" class="button" type="button" value="4" onclick="insertion(4)" ></td>
+						<td><input id="int" class="button" type="button" value="5" onclick="insertion(5)"></td>
+						<td><input id="int" class="button" type="button" value="6" onclick="insertion(6)"></td>
+						<td><input id="intM" class="button" type="button" value="-" onclick="insertion('-')"></td>
+					</tr>
+					<tr>
+						<td><input id="int" class="button" type="button" value="1" onclick="insertion(1)"></td>
+						<td><input id="int" class="button" type="button" value="2" onclick="insertion(2)"></td>
+						<td><input id="int" class="button" type="button" value="3" onclick="insertion(3)"></td>
+						<td rowspan="2"><input id="intM" class="button" style="height:115" type="button" value="=" onclick="equal()" ></td>
+					</tr>
+					<tr>
+						
+						<td colspan=2 ><input class="button" style="width:115" type="button" value="0" onclick="insertion(0)"></td>
+						<td><input id="intM" class="button" type="button" value="," onclick="insertion('.')"></td>
+						
+						
+					</tr>
+					
+				</table>
+			</div>
+
+		</body>
+	</html>

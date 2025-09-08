@@ -1,0 +1,135 @@
+*{
+	margin :0 ; 
+	padding:0 ; 
+	font-family : consolas ; 
+}
+
+h1{
+	font-size : 50px ; 
+	color : #03e9f4 ; 
+	text-shadow : 0 0 20px #03e9f4 ; 
+}
+
+.premier{ 
+	font-size : 30px ; 
+	color : white ; 
+	text-shadow : 0 0 5px white ; 
+}
+
+#playerone{
+	color : red ; 
+	text-shadow : 0 0 5px red ; 
+}
+#playertwo{
+	color : #f30aec ; 
+	text-shadow : 0 0 5px #f30aec ; 
+}
+
+h2{
+	text-shadow : 0 0 2px #03e9f4 ; 
+}
+
+
+
+body{ 
+	text-align : center ; 
+	background : #091921  ; 
+}
+
+#jeu{
+	display :  grid ; 
+	grid-template-columns:  repeat(3,1fr); 
+	width:  300px ; 
+	margin: auto ; 
+	margin-top : 20px ; 
+	margin-bottom : 20px ; 
+}
+
+.case{
+	border : 1px solid white ; /*#310d59*/
+	width : 100px ; 
+	height : 100px ;
+	line-height : 100px ; 
+	font-size : 70px;
+	color : #03e9f4  ; 
+	text-shadow : 0 0 10px white ; 
+	cursor : pointer ; 
+}
+.case:active{
+	background : #03e9f4; 
+ 
+}
+
+.btn{
+	margin : 10px ; 
+	width : 35px ; 
+	height : 35px ;
+	line-height: 5px ; 
+	font-size : 35px ;
+	color : #03e9f4 ; 
+	border : none ;
+	border-radius : 5px ; 
+	background : #091921  ; 
+	cursor : pointer ; 
+	outline : none ; 	
+}
+
+button{
+	margin : 20px ; 
+	border : none ; 
+	width : 200px ; 
+	height : 30px ; 
+	background : #091921 ; 
+	font-size : 25px ; 
+	color : #03e9f4 ; 
+	cursor : pointer ; 
+	transition : 0.4s ; 
+	outline : none ; 
+}
+#recommencer{
+	margin : 30px ;  
+	font-style : italic ; 
+}
+#playerone:hover{
+	
+	color : black #ed0707 ; 
+	box-shadow : 0 0 2px #ed0707 ,
+				  0 0 5px #ed0707 , 
+				  0 0 10px #ed0707 , 
+				  0 0 15px #ed0707 ;
+}
+#playertwo:hover{
+	
+	color : black #f30aec ; 
+	box-shadow : 0 0 2px #f30aec ,
+				  0 0 5px #f30aec , 
+				  0 0 10px #f30aec , 
+				  0 0 15px #f30aec ;
+}
+
+
+#recommencer:hover{
+	background: #03e9f4 ; 
+	color : black ; 
+	text-shadow : 0 0 10px black ; 
+	box-shadow : 0 0 2px #03e9f4 ,
+				  0 0 5px #03e9f4 , 
+				  0 0 10px #03e9f4  , 
+				  0 0 15px #03e9f4 ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

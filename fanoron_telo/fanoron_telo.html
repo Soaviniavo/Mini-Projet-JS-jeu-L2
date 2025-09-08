@@ -1,0 +1,85 @@
+<!DOCTYPE html,css,js>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0" >
+		<title>Fanoron-telo</title>
+		<link rel="stylesheet" href="style.css"/>
+	</head>
+	<body>	
+	    <h1>Fanoron-telo</h1>
+		<h2 class="premier"> premier à jouer?</h2>
+		<button class="btn" id="playerone">X</button>
+		<button class="btn" id="playertwo">O</button>
+		<section id="jeu">
+			<div data-index="0" class="case"></div>
+			<div data-index="1" class="case"></div>	
+			<div data-index="2" class="case"></div>	
+			<div data-index="3" class="case"></div>	
+			<div data-index="4" class="case"></div>	
+			<div data-index="5" class="case"></div>	
+			<div data-index="6" class="case"></div>	
+			<div data-index="7" class="case"></div>	
+			<div data-index="8" class="case"></div>
+		</section>	
+		<h2 class="stat"></h2>
+		<button id="recommencer">
+			RECOMMENCER
+		</button>
+		<div class="btn">
+			<label class="lbl" >Pour case[0]:</label>
+			<button class="btn_0_1" id="btn-btn">0->1</button>
+			<button class="btn_0_3" id="btn-btn">0->3</button>
+			<button class="btn_0_4" id="btn-btn">0->4</button><br>
+			<label class="lbl">Pour case[1]:</label>
+			<button class="btn_1_0" id="btn-btn">1->0</button>
+			<button class="btn_1_4" id="btn-btn">1->4</button>
+			<button class="btn_1_2" id="btn-btn">1->2</button><br>
+			<label class="lbl">Pour case[2]:</label>
+			<button class="btn_2_1" id="btn-btn">2->1</button>
+			<button class="btn_2_4" id="btn-btn">2->4</button>
+			<button class="btn_2_5" id="btn-btn">2->5</button><br>
+			<label class="lbl">Pour case[3]:</label>
+			<button class="btn_3_0" id="btn-btn">3->0</button>
+			<button class="btn_3_4" id="btn-btn">3->4</button>
+			<button class="btn_3_6" id="btn-btn">3->6</button><br>
+			<label class="lbl">Pour case[4]:</label>
+			<button class="btn_4_0" id="btn-btn">4->0</button>
+			<button class="btn_4_1" id="btn-btn">4->1</button>
+			<button class="btn_4_2" id="btn-btn">4->2</button><br>
+			<button class="btn_4_3" id="btn-btn">4->3</button>
+			<button class="btn_4_5" id="btn-btn">4->5</button>
+			<button class="btn_4_6" id="btn-btn">4->6</button>
+			<button class="btn_4_7" id="btn-btn">4->7</button>
+			<button class="btn_4_8" id="btn-btn">4->8</button><br>
+			<label class="lbl">Pour case[5]:</label>
+			<button class="btn_5_2" id="btn-btn">5->2</button>
+			<button class="btn_5_4" id="btn-btn">5->4</button>
+			<button class="btn_5_8" id="btn-btn">5->8</button><br>
+			<label class="lbl">Pour case[6]:</label>
+			<button class="btn_6_3" id="btn-btn">6->3</button>
+			<button class="btn_6_4" id="btn-btn">6->4</button>
+			<button class="btn_6_7" id="btn-btn">6->7</button><br>
+			<label class="lbl">Pour case[7]:</label>
+			<button class="btn_7_6" id="btn-btn">7->6</button>
+			<button class="btn_7_4" id="btn-btn">7->4</button>
+			<button class="btn_7_8" id="btn-btn">7->8</button><br>
+			<label class="lbl">Pour case[8]:</label>
+			<button class="btn_8_4" id="btn-btn">8->4</button>
+			<button class="btn_8_5" id="btn-btn">8->5</button>
+			<button class="btn_8_7" id="btn-btn">8->7</button>
+		</div>
+		<div class="matrice">
+			<label>| 0  1  2 |</label><br>
+			<label>| 3  4  5 |</label><br>
+			<label>| 6  7  8 |</label>
+		</div>
+		
+	
+		
+		
+		<script type="text/javascript" src="fanorona.js"></script>		
+		 
+	</body>
+	
+</html>

@@ -1,0 +1,73 @@
+*{
+	margin:0;
+	padding : 0 ;
+	box-sizing : border-box ;	
+}
+ .button{
+	 width:50;
+	 height:50;
+	 font-size:25 ; 
+	 margin:7px 8px;
+	 cursor:pointer ; 
+	 background:#091921;
+	  box-shadow : 5px 5px 15px  rgba(0,0,0,0.8) , -3px -3px 10px  rgba(255,255,255,0.1)  ; 
+	 border:none ; 
+	 color:white;
+	 border-radius : 10px ; 
+	 display : block ;  
+	 outline : none ; 
+	 text-shadow:0 0 5px white; 
+	 transition : 0.4s ; 
+	 
+ }
+ 
+ 
+ .button:hover{
+ }
+
+.button:active{
+	font-size : 10px ; 
+}
+
+ .textview{
+	 width:255;
+	 height:50;
+	 font-size: 25 ; 
+	 margin: 10 ; 
+	 padding : 4  ;
+	 border:none;
+	 border-radius : 20px ; 
+	 outline : none ; 
+	 background :  #091921 ;
+	 box-shadow : inset 5px 5px 15px  rgba(0,0,0,0.8) , inset -5px -5px 15px  rgba(255,255,255,0.1)  ; 
+	 text-shadow:0 0 10px white; 
+	 color :white ; 
+ }
+ .main{
+	 position:relative;
+	 border-radius : 10px ;
+	 box-shadow : 5px 5px 15px  rgba(0,0,0,0.8) , -5px -5px 10px  rgba(255,255,255,0.1)  ; 
+	 padding : 10px 20px  ; 
+	 margin : auto ;
+ }
+ 
+ body{
+	 background : #091921 ;
+	 align-items : center ; 
+	 justify-content : center  ;
+	 display : flex ; 	
+ }
+ #intC{
+	 color :red ; 
+ }
+ #intD{
+	 color :#39e225 ; 
+ }
+ #intM{
+	 color : #d3f611 ; 
+	 
+ }
+ 
+ 
+ 
+ 
